@@ -1,0 +1,26 @@
+# Keep Python source (*.py) and Markdown documentation (*.md) trackable.
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary state
+.ipynb_checkpoints/
+
+# Local Trackio database and traces
+.trackio/
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+
+# Common OS and generated logs
+.DS_Store
+Thumbs.db
+*.log
+
+
+# Project files intentionally kept local
+/AGENTS.md
+/qwen3_0_6b_math500_interaction_cases.py
