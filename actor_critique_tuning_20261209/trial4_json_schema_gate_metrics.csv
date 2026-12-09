@@ -1,0 +1,2 @@
+valid_critic_decisions,rows_excluded_from_gate_metrics,true_positive,false_positive,false_negative,true_negative,accept_precision,wrong_fraction_among_accepts,false_positive_rate,accept_rate,wrong_drafts_fixed_by_revision
+10,0,5,1,0,4,0.8333333333333334,0.16666666666666666,0.2,0.6,0.25

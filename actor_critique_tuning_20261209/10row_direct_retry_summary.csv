@@ -1,0 +1,4 @@
+method,n,correct,accuracy,calls_per_row
+initial actor,10,6,0.6,1
+actor critique,10,7,0.7,2
+direct actor retry,10,8,0.8,1

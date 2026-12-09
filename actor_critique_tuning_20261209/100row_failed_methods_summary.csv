@@ -1,0 +1,4 @@
+method,n_failed_rows,revisions_correct,accuracy_on_failed_subset,model_calls_per_row
+Previous critic-guided revision,35,1,0.02857142857142857,2
+Direct actor-only retry,35,3,0.08571428571428572,1
+Skeptical critic then actor,35,0,0.0,2
