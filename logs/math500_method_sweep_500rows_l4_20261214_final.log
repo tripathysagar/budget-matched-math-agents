@@ -1,0 +1,1066 @@
+Starting 1/500 uid=test/prealgebra/1930.json
+Starting 1/500 uid=test/prealgebra/1930.json
+Finished 1/500 calls=12 completion_tokens=41947
+Starting 2/500 uid=test/prealgebra/1686.json
+Finished 2/500 calls=12 completion_tokens=6468
+Starting 3/500 uid=test/algebra/2470.json
+Finished 3/500 calls=12 completion_tokens=6311
+Starting 4/500 uid=test/precalculus/285.json
+Starting 4/500 uid=test/precalculus/285.json
+Starting 5/500 uid=test/prealgebra/930.json
+Starting 6/500 uid=test/intermediate_algebra/1354.json
+Starting 7/500 uid=test/geometry/178.json
+Starting 8/500 uid=test/intermediate_algebra/121.json
+Finished 7/500 calls=12 completion_tokens=7766
+Starting 9/500 uid=test/precalculus/742.json
+Finished 5/500 calls=12 completion_tokens=9678
+Starting 4/500 uid=test/precalculus/285.json
+Starting 6/500 uid=test/intermediate_algebra/1354.json
+Starting 8/500 uid=test/intermediate_algebra/121.json
+Starting 9/500 uid=test/precalculus/742.json
+Starting 10/500 uid=test/algebra/621.json
+Finished 4/500 calls=12 completion_tokens=24781
+Starting 11/500 uid=test/counting_and_probability/25149.json
+Finished 9/500 calls=12 completion_tokens=29468
+Starting 12/500 uid=test/prealgebra/153.json
+Finished 8/500 calls=12 completion_tokens=30320
+Starting 13/500 uid=test/algebra/2476.json
+Finished 10/500 calls=12 completion_tokens=11148
+Starting 14/500 uid=test/number_theory/914.json
+Finished 12/500 calls=12 completion_tokens=6638
+Starting 15/500 uid=test/algebra/1199.json
+Finished 6/500 calls=12 completion_tokens=40308
+Starting 16/500 uid=test/counting_and_probability/1060.json
+Finished 14/500 calls=12 completion_tokens=9705
+Starting 17/500 uid=test/number_theory/1287.json
+Finished 15/500 calls=12 completion_tokens=10760
+Starting 18/500 uid=test/prealgebra/1353.json
+Finished 13/500 calls=12 completion_tokens=20803
+Starting 19/500 uid=test/algebra/1214.json
+Finished 16/500 calls=12 completion_tokens=9074
+Starting 11/500 uid=test/counting_and_probability/25149.json
+Starting 17/500 uid=test/number_theory/1287.json
+Starting 18/500 uid=test/prealgebra/1353.json
+Starting 19/500 uid=test/algebra/1214.json
+Starting 20/500 uid=test/intermediate_algebra/117.json
+Starting 21/500 uid=test/precalculus/1105.json
+Starting 22/500 uid=test/number_theory/417.json
+Starting 23/500 uid=test/geometry/477.json
+Starting 11/500 uid=test/counting_and_probability/25149.json
+Starting 17/500 uid=test/number_theory/1287.json
+Starting 18/500 uid=test/prealgebra/1353.json
+Starting 19/500 uid=test/algebra/1214.json
+Starting 20/500 uid=test/intermediate_algebra/117.json
+Starting 21/500 uid=test/precalculus/1105.json
+Starting 22/500 uid=test/number_theory/417.json
+Starting 23/500 uid=test/geometry/477.json
+Starting 24/500 uid=test/intermediate_algebra/1217.json
+Starting 25/500 uid=test/precalculus/801.json
+Starting 26/500 uid=test/intermediate_algebra/662.json
+Starting 27/500 uid=test/geometry/538.json
+Starting 28/500 uid=test/algebra/2430.json
+Starting 29/500 uid=test/number_theory/838.json
+Starting 30/500 uid=test/intermediate_algebra/1210.json
+Starting 31/500 uid=test/algebra/2159.json
+Starting 11/500 uid=test/counting_and_probability/25149.json
+Starting 17/500 uid=test/number_theory/1287.json
+Starting 18/500 uid=test/prealgebra/1353.json
+Starting 19/500 uid=test/algebra/1214.json
+Starting 20/500 uid=test/intermediate_algebra/117.json
+Starting 21/500 uid=test/precalculus/1105.json
+Starting 22/500 uid=test/number_theory/417.json
+Starting 23/500 uid=test/geometry/477.json
+Starting 24/500 uid=test/intermediate_algebra/1217.json
+Starting 25/500 uid=test/precalculus/801.json
+Starting 26/500 uid=test/intermediate_algebra/662.json
+Starting 27/500 uid=test/geometry/538.json
+Starting 28/500 uid=test/algebra/2430.json
+Starting 29/500 uid=test/number_theory/838.json
+Starting 30/500 uid=test/intermediate_algebra/1210.json
+Starting 31/500 uid=test/algebra/2159.json
+Starting 32/500 uid=test/precalculus/807.json
+Starting 33/500 uid=test/number_theory/1065.json
+Starting 34/500 uid=test/algebra/853.json
+Starting 35/500 uid=test/algebra/109.json
+Starting 36/500 uid=test/intermediate_algebra/834.json
+Starting 37/500 uid=test/intermediate_algebra/1849.json
+Starting 38/500 uid=test/geometry/229.json
+Starting 39/500 uid=test/algebra/187.json
+Starting 40/500 uid=test/prealgebra/1640.json
+Starting 41/500 uid=test/algebra/435.json
+Starting 42/500 uid=test/prealgebra/1743.json
+Starting 43/500 uid=test/precalculus/1201.json
+Starting 44/500 uid=test/prealgebra/1272.json
+Starting 45/500 uid=test/algebra/1098.json
+Starting 46/500 uid=test/precalculus/703.json
+Starting 47/500 uid=test/prealgebra/977.json
+Starting 11/500 uid=test/counting_and_probability/25149.json
+Starting 17/500 uid=test/number_theory/1287.json
+Starting 18/500 uid=test/prealgebra/1353.json
+Starting 19/500 uid=test/algebra/1214.json
+Starting 20/500 uid=test/intermediate_algebra/117.json
+Starting 21/500 uid=test/precalculus/1105.json
+Starting 22/500 uid=test/number_theory/417.json
+Starting 23/500 uid=test/geometry/477.json
+Starting 24/500 uid=test/intermediate_algebra/1217.json
+Starting 25/500 uid=test/precalculus/801.json
+Starting 26/500 uid=test/intermediate_algebra/662.json
+Starting 27/500 uid=test/geometry/538.json
+Starting 28/500 uid=test/algebra/2430.json
+Starting 29/500 uid=test/number_theory/838.json
+Starting 30/500 uid=test/intermediate_algebra/1210.json
+Starting 31/500 uid=test/algebra/2159.json
+Starting 32/500 uid=test/precalculus/807.json
+Starting 33/500 uid=test/number_theory/1065.json
+Starting 34/500 uid=test/algebra/853.json
+Starting 35/500 uid=test/algebra/109.json
+Starting 36/500 uid=test/intermediate_algebra/834.json
+Starting 37/500 uid=test/intermediate_algebra/1849.json
+Starting 38/500 uid=test/geometry/229.json
+Starting 39/500 uid=test/algebra/187.json
+Starting 40/500 uid=test/prealgebra/1640.json
+Starting 41/500 uid=test/algebra/435.json
+Starting 42/500 uid=test/prealgebra/1743.json
+Starting 43/500 uid=test/precalculus/1201.json
+Starting 44/500 uid=test/prealgebra/1272.json
+Starting 45/500 uid=test/algebra/1098.json
+Starting 46/500 uid=test/precalculus/703.json
+Starting 47/500 uid=test/prealgebra/977.json
+Starting 48/500 uid=test/intermediate_algebra/1232.json
+Starting 49/500 uid=test/intermediate_algebra/690.json
+Starting 50/500 uid=test/prealgebra/1003.json
+Starting 51/500 uid=test/intermediate_algebra/1365.json
+Starting 52/500 uid=test/precalculus/323.json
+Starting 53/500 uid=test/precalculus/697.json
+Starting 54/500 uid=test/algebra/351.json
+Starting 55/500 uid=test/intermediate_algebra/1930.json
+Starting 56/500 uid=test/intermediate_algebra/1300.json
+Starting 57/500 uid=test/precalculus/43.json
+Starting 58/500 uid=test/algebra/1072.json
+Starting 59/500 uid=test/number_theory/598.json
+Starting 60/500 uid=test/intermediate_algebra/1408.json
+Starting 61/500 uid=test/counting_and_probability/181.json
+Starting 62/500 uid=test/geometry/183.json
+Starting 63/500 uid=test/prealgebra/1458.json
+Starting 64/500 uid=test/intermediate_algebra/1247.json
+Finished 45/500 calls=12 completion_tokens=4189
+Starting 65/500 uid=test/prealgebra/465.json
+Finished 19/500 calls=12 completion_tokens=4385
+Starting 66/500 uid=test/counting_and_probability/430.json
+Finished 35/500 calls=12 completion_tokens=4796
+Starting 67/500 uid=test/algebra/246.json
+Finished 47/500 calls=12 completion_tokens=5081
+Starting 68/500 uid=test/prealgebra/993.json
+Finished 44/500 calls=12 completion_tokens=5197
+Starting 69/500 uid=test/algebra/224.json
+Finished 57/500 calls=12 completion_tokens=5430
+Starting 70/500 uid=test/counting_and_probability/190.json
+Finished 21/500 calls=12 completion_tokens=6163
+Starting 71/500 uid=test/intermediate_algebra/964.json
+Finished 63/500 calls=12 completion_tokens=6801
+Starting 72/500 uid=test/prealgebra/1297.json
+Finished 54/500 calls=12 completion_tokens=7391
+Starting 73/500 uid=test/algebra/2257.json
+Finished 39/500 calls=12 completion_tokens=8404
+Starting 74/500 uid=test/prealgebra/1572.json
+Finished 40/500 calls=12 completion_tokens=8853
+Starting 75/500 uid=test/precalculus/695.json
+Finished 27/500 calls=12 completion_tokens=9248
+Starting 76/500 uid=test/number_theory/156.json
+Finished 17/500 calls=12 completion_tokens=10250
+Starting 77/500 uid=test/intermediate_algebra/1779.json
+Finished 41/500 calls=12 completion_tokens=11343
+Starting 78/500 uid=test/intermediate_algebra/2046.json
+Finished 42/500 calls=12 completion_tokens=11609
+Starting 79/500 uid=test/number_theory/769.json
+Finished 36/500 calls=12 completion_tokens=12098
+Starting 80/500 uid=test/prealgebra/1908.json
+Finished 18/500 calls=12 completion_tokens=12404
+Starting 81/500 uid=test/algebra/524.json
+Finished 48/500 calls=12 completion_tokens=12371
+Starting 82/500 uid=test/precalculus/1133.json
+Finished 28/500 calls=12 completion_tokens=13071
+Starting 83/500 uid=test/algebra/2064.json
+Finished 32/500 calls=12 completion_tokens=13266
+Starting 84/500 uid=test/prealgebra/954.json
+Finished 70/500 calls=12 completion_tokens=6614
+Starting 85/500 uid=test/prealgebra/1252.json
+Finished 69/500 calls=12 completion_tokens=7964
+Starting 86/500 uid=test/algebra/972.json
+Finished 67/500 calls=12 completion_tokens=9301
+Starting 87/500 uid=test/counting_and_probability/216.json
+Finished 23/500 calls=12 completion_tokens=15354
+Starting 88/500 uid=test/geometry/547.json
+Finished 72/500 calls=12 completion_tokens=7735
+Starting 89/500 uid=test/algebra/2023.json
+Finished 31/500 calls=12 completion_tokens=15899
+Starting 90/500 uid=test/precalculus/986.json
+Finished 74/500 calls=12 completion_tokens=7378
+Starting 91/500 uid=test/algebra/2264.json
+Finished 58/500 calls=12 completion_tokens=17709
+Starting 92/500 uid=test/precalculus/826.json
+Finished 73/500 calls=12 completion_tokens=8692
+Starting 93/500 uid=test/prealgebra/1558.json
+Finished 33/500 calls=12 completion_tokens=18272
+Starting 94/500 uid=test/algebra/893.json
+Finished 68/500 calls=12 completion_tokens=12833
+Starting 95/500 uid=test/intermediate_algebra/894.json
+Finished 56/500 calls=12 completion_tokens=18990
+Starting 96/500 uid=test/intermediate_algebra/183.json
+Finished 81/500 calls=12 completion_tokens=5928
+Starting 97/500 uid=test/algebra/1004.json
+Finished 34/500 calls=12 completion_tokens=19486
+Starting 98/500 uid=test/prealgebra/192.json
+Finished 64/500 calls=12 completion_tokens=16023
+Starting 99/500 uid=test/intermediate_algebra/1422.json
+Finished 76/500 calls=12 completion_tokens=11548
+Starting 100/500 uid=test/intermediate_algebra/102.json
+Finished 80/500 calls=12 completion_tokens=9330
+Starting 101/500 uid=test/prealgebra/846.json
+Finished 89/500 calls=12 completion_tokens=7316
+Starting 102/500 uid=test/geometry/254.json
+Finished 84/500 calls=12 completion_tokens=9885
+Starting 103/500 uid=test/counting_and_probability/525.json
+Finished 52/500 calls=12 completion_tokens=24446
+Starting 104/500 uid=test/intermediate_algebra/1405.json
+Starting 105/500 uid=test/algebra/2584.json
+Finished 97/500 calls=12 completion_tokens=4414
+Finished 75/500 calls=12 completion_tokens=14791
+Starting 106/500 uid=test/counting_and_probability/737.json
+Finished 24/500 calls=12 completion_tokens=25320
+Starting 107/500 uid=test/prealgebra/1203.json
+Finished 30/500 calls=12 completion_tokens=25491
+Starting 108/500 uid=test/intermediate_algebra/446.json
+Finished 53/500 calls=12 completion_tokens=26222
+Starting 109/500 uid=test/geometry/172.json
+Finished 98/500 calls=12 completion_tokens=4695
+Starting 110/500 uid=test/algebra/722.json
+Finished 83/500 calls=12 completion_tokens=12598
+Starting 111/500 uid=test/geometry/456.json
+Finished 85/500 calls=12 completion_tokens=12960
+Starting 112/500 uid=test/geometry/221.json
+Finished 78/500 calls=12 completion_tokens=15611
+Starting 113/500 uid=test/intermediate_algebra/955.json
+Finished 79/500 calls=12 completion_tokens=16847
+Starting 114/500 uid=test/algebra/2735.json
+Finished 86/500 calls=12 completion_tokens=13614
+Starting 115/500 uid=test/algebra/1339.json
+Finished 49/500 calls=12 completion_tokens=30733
+Starting 116/500 uid=test/number_theory/1128.json
+Finished 107/500 calls=12 completion_tokens=4590
+Starting 117/500 uid=test/prealgebra/1784.json
+Finished 46/500 calls=12 completion_tokens=31381
+Starting 118/500 uid=test/intermediate_algebra/128.json
+Finished 51/500 calls=12 completion_tokens=31707
+Starting 119/500 uid=test/counting_and_probability/1014.json
+Finished 94/500 calls=12 completion_tokens=12334
+Starting 120/500 uid=test/intermediate_algebra/1411.json
+Finished 11/500 calls=12 completion_tokens=31795
+Starting 121/500 uid=test/counting_and_probability/14.json
+Finished 101/500 calls=12 completion_tokens=7592
+Starting 122/500 uid=test/prealgebra/1113.json
+Finished 105/500 calls=12 completion_tokens=7563
+Starting 123/500 uid=test/intermediate_algebra/1123.json
+Finished 66/500 calls=12 completion_tokens=28231
+Starting 124/500 uid=test/intermediate_algebra/1350.json
+Finished 87/500 calls=12 completion_tokens=17930
+Starting 125/500 uid=test/number_theory/1055.json
+Finished 29/500 calls=12 completion_tokens=34796
+Starting 126/500 uid=test/number_theory/1000.json
+Finished 110/500 calls=12 completion_tokens=7560
+Starting 127/500 uid=test/counting_and_probability/913.json
+Finished 111/500 calls=12 completion_tokens=6489
+Starting 128/500 uid=test/prealgebra/1187.json
+Finished 38/500 calls=12 completion_tokens=35902
+Starting 129/500 uid=test/prealgebra/1227.json
+Finished 93/500 calls=12 completion_tokens=16492
+Starting 130/500 uid=test/intermediate_algebra/101.json
+Finished 102/500 calls=12 completion_tokens=11274
+Starting 131/500 uid=test/prealgebra/260.json
+Finished 106/500 calls=12 completion_tokens=12515
+Starting 132/500 uid=test/algebra/2486.json
+Finished 37/500 calls=12 completion_tokens=39061
+Starting 133/500 uid=test/geometry/826.json
+Finished 65/500 calls=12 completion_tokens=34251
+Starting 134/500 uid=test/number_theory/488.json
+Finished 99/500 calls=12 completion_tokens=17534
+Starting 135/500 uid=test/number_theory/1185.json
+Finished 62/500 calls=12 completion_tokens=41546
+Starting 136/500 uid=test/algebra/858.json
+Finished 71/500 calls=12 completion_tokens=33852
+Starting 137/500 uid=test/number_theory/686.json
+Finished 50/500 calls=12 completion_tokens=42283
+Starting 138/500 uid=test/precalculus/768.json
+Finished 20/500 calls=12 completion_tokens=42051
+Starting 139/500 uid=test/geometry/1097.json
+Finished 26/500 calls=12 completion_tokens=42132
+Starting 140/500 uid=test/intermediate_algebra/582.json
+Finished 55/500 calls=12 completion_tokens=42397
+Starting 141/500 uid=test/algebra/1787.json
+Finished 25/500 calls=12 completion_tokens=42338
+Starting 142/500 uid=test/algebra/1082.json
+Finished 91/500 calls=12 completion_tokens=23935
+Starting 143/500 uid=test/intermediate_algebra/1279.json
+Finished 61/500 calls=12 completion_tokens=42744
+Starting 144/500 uid=test/prealgebra/1555.json
+Finished 114/500 calls=12 completion_tokens=12093
+Starting 145/500 uid=test/algebra/2779.json
+Finished 121/500 calls=12 completion_tokens=9426
+Starting 146/500 uid=test/precalculus/1146.json
+Finished 43/500 calls=12 completion_tokens=43559
+Starting 147/500 uid=test/number_theory/255.json
+Finished 112/500 calls=12 completion_tokens=14609
+Starting 148/500 uid=test/geometry/880.json
+Finished 108/500 calls=12 completion_tokens=17528
+Starting 149/500 uid=test/intermediate_algebra/1572.json
+Finished 116/500 calls=12 completion_tokens=12700
+Starting 150/500 uid=test/intermediate_algebra/986.json
+Finished 115/500 calls=12 completion_tokens=12870
+Starting 151/500 uid=test/precalculus/117.json
+Finished 129/500 calls=12 completion_tokens=7840
+Starting 152/500 uid=test/counting_and_probability/508.json
+Finished 60/500 calls=12 completion_tokens=45879
+Starting 153/500 uid=test/precalculus/1289.json
+Finished 117/500 calls=12 completion_tokens=13401
+Starting 154/500 uid=test/algebra/101.json
+Finished 127/500 calls=12 completion_tokens=10871
+Starting 155/500 uid=test/algebra/2036.json
+Finished 122/500 calls=12 completion_tokens=13649
+Starting 156/500 uid=test/counting_and_probability/1003.json
+Finished 136/500 calls=12 completion_tokens=6712
+Starting 157/500 uid=test/prealgebra/1807.json
+Finished 123/500 calls=12 completion_tokens=15371
+Starting 158/500 uid=test/algebra/2626.json
+Finished 59/500 calls=12 completion_tokens=47905
+Starting 159/500 uid=test/algebra/1184.json
+Finished 144/500 calls=12 completion_tokens=6608
+Starting 160/500 uid=test/counting_and_probability/1009.json
+Finished 100/500 calls=12 completion_tokens=28273
+Starting 161/500 uid=test/intermediate_algebra/149.json
+Finished 119/500 calls=12 completion_tokens=19436
+Starting 162/500 uid=test/algebra/2700.json
+Finished 149/500 calls=12 completion_tokens=6526
+Starting 163/500 uid=test/prealgebra/307.json
+Finished 153/500 calls=12 completion_tokens=5695
+Starting 164/500 uid=test/precalculus/659.json
+Finished 104/500 calls=12 completion_tokens=28284
+Starting 165/500 uid=test/algebra/791.json
+Finished 88/500 calls=12 completion_tokens=37177
+Starting 166/500 uid=test/algebra/1031.json
+Finished 77/500 calls=12 completion_tokens=42757
+Starting 167/500 uid=test/number_theory/820.json
+Finished 155/500 calls=12 completion_tokens=5929
+Starting 168/500 uid=test/geometry/347.json
+Finished 135/500 calls=12 completion_tokens=14244
+Starting 169/500 uid=test/algebra/1960.json
+Finished 128/500 calls=12 completion_tokens=19430
+Starting 170/500 uid=test/intermediate_algebra/362.json
+Finished 132/500 calls=12 completion_tokens=16843
+Starting 171/500 uid=test/intermediate_algebra/860.json
+Finished 82/500 calls=12 completion_tokens=43149
+Starting 172/500 uid=test/intermediate_algebra/966.json
+Finished 126/500 calls=12 completion_tokens=21023
+Starting 173/500 uid=test/algebra/1078.json
+Finished 154/500 calls=12 completion_tokens=7762
+Starting 174/500 uid=test/prealgebra/996.json
+Finished 96/500 calls=12 completion_tokens=37994
+Starting 175/500 uid=test/counting_and_probability/10.json
+Finished 125/500 calls=12 completion_tokens=22475
+Starting 176/500 uid=test/precalculus/989.json
+Finished 161/500 calls=12 completion_tokens=4610
+Starting 177/500 uid=test/prealgebra/1787.json
+Finished 163/500 calls=12 completion_tokens=4395
+Starting 178/500 uid=test/intermediate_algebra/1714.json
+Finished 137/500 calls=12 completion_tokens=16112
+Starting 179/500 uid=test/algebra/1578.json
+Finished 141/500 calls=12 completion_tokens=16098
+Starting 180/500 uid=test/algebra/2743.json
+Finished 118/500 calls=12 completion_tokens=27526
+Starting 181/500 uid=test/algebra/2427.json
+Finished 92/500 calls=12 completion_tokens=42365
+Starting 182/500 uid=test/precalculus/881.json
+Finished 90/500 calls=12 completion_tokens=43558
+Starting 183/500 uid=test/geometry/795.json
+Finished 130/500 calls=12 completion_tokens=25160
+Starting 184/500 uid=test/number_theory/132.json
+Finished 169/500 calls=12 completion_tokens=6194
+Starting 185/500 uid=test/algebra/1814.json
+Finished 152/500 calls=12 completion_tokens=17090
+Starting 186/500 uid=test/algebra/425.json
+Finished 134/500 calls=12 completion_tokens=22102
+Starting 187/500 uid=test/intermediate_algebra/1166.json
+Finished 147/500 calls=12 completion_tokens=19885
+Starting 188/500 uid=test/precalculus/1313.json
+Finished 166/500 calls=12 completion_tokens=8738
+Starting 189/500 uid=test/precalculus/1172.json
+Finished 95/500 calls=12 completion_tokens=45604
+Starting 190/500 uid=test/algebra/769.json
+Finished 157/500 calls=12 completion_tokens=13976
+Starting 191/500 uid=test/algebra/2680.json
+Finished 177/500 calls=12 completion_tokens=6547
+Starting 192/500 uid=test/intermediate_algebra/1000.json
+Finished 168/500 calls=12 completion_tokens=8985
+Starting 193/500 uid=test/prealgebra/1655.json
+Finished 178/500 calls=12 completion_tokens=6343
+Starting 194/500 uid=test/intermediate_algebra/1555.json
+Finished 180/500 calls=12 completion_tokens=5478
+Starting 195/500 uid=test/intermediate_algebra/1510.json
+Finished 174/500 calls=12 completion_tokens=8555
+Starting 196/500 uid=test/algebra/291.json
+Finished 142/500 calls=12 completion_tokens=24468
+Starting 197/500 uid=test/number_theory/864.json
+Finished 109/500 calls=12 completion_tokens=40255
+Starting 198/500 uid=test/intermediate_algebra/956.json
+Finished 138/500 calls=12 completion_tokens=25350
+Starting 199/500 uid=test/intermediate_algebra/1797.json
+Finished 103/500 calls=12 completion_tokens=43152
+Starting 200/500 uid=test/algebra/2253.json
+Finished 150/500 calls=12 completion_tokens=23742
+Starting 201/500 uid=test/algebra/1529.json
+Finished 179/500 calls=12 completion_tokens=10455
+Starting 202/500 uid=test/number_theory/572.json
+Finished 22/500 calls=12 completion_tokens=70466
+Starting 203/500 uid=test/prealgebra/1730.json
+Finished 186/500 calls=12 completion_tokens=6011
+Starting 204/500 uid=test/intermediate_algebra/1508.json
+Finished 190/500 calls=12 completion_tokens=4980
+Starting 205/500 uid=test/counting_and_probability/761.json
+Finished 185/500 calls=12 completion_tokens=6596
+Starting 206/500 uid=test/precalculus/145.json
+Finished 113/500 calls=12 completion_tokens=42707
+Starting 207/500 uid=test/prealgebra/1317.json
+Finished 173/500 calls=12 completion_tokens=14076
+Starting 208/500 uid=test/counting_and_probability/71.json
+Finished 131/500 calls=12 completion_tokens=32877
+Starting 209/500 uid=test/intermediate_algebra/1837.json
+Finished 120/500 calls=12 completion_tokens=39905
+Starting 210/500 uid=test/intermediate_algebra/232.json
+Finished 191/500 calls=12 completion_tokens=5952
+Starting 211/500 uid=test/intermediate_algebra/90.json
+Finished 184/500 calls=12 completion_tokens=9104
+Starting 212/500 uid=test/intermediate_algebra/1063.json
+Finished 160/500 calls=12 completion_tokens=20246
+Starting 213/500 uid=test/algebra/1338.json
+Finished 197/500 calls=12 completion_tokens=5637
+Starting 214/500 uid=test/algebra/305.json
+Finished 159/500 calls=12 completion_tokens=23087
+Starting 215/500 uid=test/algebra/1936.json
+Finished 146/500 calls=12 completion_tokens=30398
+Starting 216/500 uid=test/prealgebra/2086.json
+Finished 145/500 calls=12 completion_tokens=30648
+Starting 217/500 uid=test/number_theory/847.json
+Finished 200/500 calls=12 completion_tokens=5013
+Starting 218/500 uid=test/counting_and_probability/282.json
+Finished 139/500 calls=12 completion_tokens=32834
+Starting 219/500 uid=test/algebra/1519.json
+Finished 194/500 calls=12 completion_tokens=10447
+Starting 220/500 uid=test/algebra/1143.json
+Finished 183/500 calls=12 completion_tokens=13910
+Starting 221/500 uid=test/prealgebra/1251.json
+Finished 171/500 calls=12 completion_tokens=21691
+Starting 222/500 uid=test/prealgebra/1840.json
+Finished 143/500 calls=12 completion_tokens=34150
+Starting 223/500 uid=test/algebra/170.json
+Finished 202/500 calls=12 completion_tokens=5407
+Starting 224/500 uid=test/precalculus/675.json
+Finished 164/500 calls=12 completion_tokens=21202
+Starting 225/500 uid=test/algebra/1796.json
+Finished 148/500 calls=12 completion_tokens=33035
+Starting 226/500 uid=test/intermediate_algebra/1981.json
+Finished 201/500 calls=12 completion_tokens=5663
+Starting 227/500 uid=test/algebra/114.json
+Finished 140/500 calls=12 completion_tokens=42748
+Starting 228/500 uid=test/algebra/2043.json
+Finished 133/500 calls=12 completion_tokens=34790
+Starting 229/500 uid=test/counting_and_probability/188.json
+Finished 165/500 calls=12 completion_tokens=19608
+Starting 230/500 uid=test/counting_and_probability/116.json
+Finished 167/500 calls=12 completion_tokens=28317
+Starting 231/500 uid=test/algebra/841.json
+Finished 182/500 calls=12 completion_tokens=20062
+Starting 232/500 uid=test/algebra/2277.json
+Finished 124/500 calls=12 completion_tokens=41761
+Starting 233/500 uid=test/precalculus/1056.json
+Finished 151/500 calls=12 completion_tokens=32425
+Starting 234/500 uid=test/prealgebra/1995.json
+Finished 205/500 calls=12 completion_tokens=6143
+Starting 235/500 uid=test/geometry/465.json
+Finished 203/500 calls=12 completion_tokens=7328
+Starting 236/500 uid=test/precalculus/477.json
+Finished 193/500 calls=12 completion_tokens=16070
+Starting 237/500 uid=test/number_theory/634.json
+Finished 175/500 calls=12 completion_tokens=26865
+Starting 238/500 uid=test/algebra/1303.json
+Finished 207/500 calls=12 completion_tokens=5040
+Starting 239/500 uid=test/algebra/24.json
+Finished 196/500 calls=12 completion_tokens=13868
+Starting 240/500 uid=test/algebra/2391.json
+Finished 215/500 calls=12 completion_tokens=4863
+Starting 241/500 uid=test/counting_and_probability/666.json
+Finished 188/500 calls=12 completion_tokens=22632
+Starting 242/500 uid=test/prealgebra/378.json
+Finished 214/500 calls=12 completion_tokens=6674
+Starting 243/500 uid=test/algebra/975.json
+Finished 199/500 calls=12 completion_tokens=22234
+Starting 244/500 uid=test/number_theory/357.json
+Finished 181/500 calls=12 completion_tokens=28410
+Starting 245/500 uid=test/geometry/106.json
+Finished 158/500 calls=12 completion_tokens=41438
+Starting 246/500 uid=test/prealgebra/1924.json
+Finished 162/500 calls=12 completion_tokens=42396
+Starting 247/500 uid=test/prealgebra/1733.json
+Finished 156/500 calls=12 completion_tokens=42714
+Starting 248/500 uid=test/algebra/988.json
+Finished 172/500 calls=12 completion_tokens=33041
+Starting 249/500 uid=test/algebra/694.json
+Finished 222/500 calls=12 completion_tokens=7549
+Starting 250/500 uid=test/algebra/1937.json
+Finished 238/500 calls=12 completion_tokens=4069
+Starting 251/500 uid=test/prealgebra/1298.json
+Finished 231/500 calls=12 completion_tokens=7363
+Starting 252/500 uid=test/counting_and_probability/199.json
+Finished 225/500 calls=12 completion_tokens=8329
+Starting 253/500 uid=test/intermediate_algebra/1126.json
+Finished 239/500 calls=12 completion_tokens=4133
+Starting 254/500 uid=test/precalculus/580.json
+Finished 208/500 calls=12 completion_tokens=11771
+Starting 255/500 uid=test/number_theory/737.json
+Finished 230/500 calls=12 completion_tokens=9476
+Starting 256/500 uid=test/number_theory/466.json
+Finished 213/500 calls=12 completion_tokens=11406
+Starting 257/500 uid=test/prealgebra/1233.json
+Finished 204/500 calls=12 completion_tokens=18497
+Starting 258/500 uid=test/algebra/776.json
+Finished 217/500 calls=12 completion_tokens=11374
+Starting 259/500 uid=test/prealgebra/2057.json
+Finished 234/500 calls=12 completion_tokens=9643
+Starting 260/500 uid=test/number_theory/149.json
+Finished 223/500 calls=12 completion_tokens=11665
+Starting 261/500 uid=test/prealgebra/65.json
+Finished 236/500 calls=12 completion_tokens=8966
+Starting 262/500 uid=test/precalculus/927.json
+Finished 251/500 calls=12 completion_tokens=3012
+Starting 263/500 uid=test/algebra/849.json
+Finished 246/500 calls=12 completion_tokens=4555
+Starting 264/500 uid=test/number_theory/239.json
+Finished 220/500 calls=12 completion_tokens=13808
+Starting 265/500 uid=test/precalculus/1082.json
+Finished 228/500 calls=12 completion_tokens=13292
+Starting 266/500 uid=test/intermediate_algebra/1388.json
+Finished 219/500 calls=12 completion_tokens=14561
+Starting 267/500 uid=test/counting_and_probability/377.json
+Finished 241/500 calls=12 completion_tokens=8555
+Starting 268/500 uid=test/precalculus/441.json
+Finished 248/500 calls=12 completion_tokens=5711
+Starting 269/500 uid=test/precalculus/1291.json
+Finished 240/500 calls=12 completion_tokens=9528
+Starting 270/500 uid=test/algebra/1275.json
+Finished 245/500 calls=12 completion_tokens=6677
+Starting 271/500 uid=test/counting_and_probability/1114.json
+Finished 176/500 calls=12 completion_tokens=40835
+Starting 272/500 uid=test/algebra/1934.json
+Finished 256/500 calls=12 completion_tokens=4552
+Starting 273/500 uid=test/algebra/529.json
+Finished 170/500 calls=12 completion_tokens=42623
+Starting 274/500 uid=test/prealgebra/1356.json
+Finished 227/500 calls=12 completion_tokens=15773
+Starting 275/500 uid=test/precalculus/1281.json
+Finished 249/500 calls=12 completion_tokens=8855
+Starting 276/500 uid=test/number_theory/342.json
+Finished 209/500 calls=12 completion_tokens=19136
+Starting 277/500 uid=test/number_theory/931.json
+Finished 216/500 calls=12 completion_tokens=18581
+Starting 278/500 uid=test/number_theory/46.json
+Finished 250/500 calls=12 completion_tokens=9900
+Starting 279/500 uid=test/precalculus/452.json
+Finished 198/500 calls=12 completion_tokens=38580
+Starting 280/500 uid=test/intermediate_algebra/1544.json
+Finished 259/500 calls=12 completion_tokens=6404
+Starting 281/500 uid=test/algebra/518.json
+Finished 263/500 calls=12 completion_tokens=5739
+Starting 282/500 uid=test/prealgebra/572.json
+Finished 226/500 calls=12 completion_tokens=19869
+Starting 283/500 uid=test/number_theory/410.json
+Finished 254/500 calls=12 completion_tokens=10588
+Starting 284/500 uid=test/geometry/802.json
+Finished 276/500 calls=12 completion_tokens=3789
+Starting 285/500 uid=test/prealgebra/914.json
+Finished 232/500 calls=12 completion_tokens=21542
+Starting 286/500 uid=test/algebra/907.json
+Finished 187/500 calls=12 completion_tokens=41459
+Starting 287/500 uid=test/counting_and_probability/731.json
+Finished 211/500 calls=12 completion_tokens=25075
+Starting 288/500 uid=test/number_theory/13.json
+Finished 261/500 calls=12 completion_tokens=9864
+Starting 289/500 uid=test/algebra/2570.json
+Finished 258/500 calls=12 completion_tokens=11058
+Starting 290/500 uid=test/geometry/615.json
+Finished 242/500 calls=12 completion_tokens=16646
+Starting 291/500 uid=test/algebra/2780.json
+Finished 274/500 calls=12 completion_tokens=6085
+Starting 292/500 uid=test/precalculus/34.json
+Finished 189/500 calls=12 completion_tokens=42095
+Starting 293/500 uid=test/number_theory/22.json
+Finished 257/500 calls=12 completion_tokens=12327
+Starting 294/500 uid=test/algebra/1457.json
+Finished 264/500 calls=12 completion_tokens=9679
+Starting 295/500 uid=test/number_theory/978.json
+Finished 282/500 calls=12 completion_tokens=3681
+Starting 296/500 uid=test/geometry/483.json
+Finished 272/500 calls=12 completion_tokens=8054
+Starting 297/500 uid=test/geometry/473.json
+Finished 192/500 calls=12 completion_tokens=42875
+Starting 298/500 uid=test/number_theory/368.json
+Finished 260/500 calls=12 completion_tokens=14585
+Starting 299/500 uid=test/algebra/2592.json
+Finished 237/500 calls=12 completion_tokens=24713
+Starting 300/500 uid=test/algebra/668.json
+Finished 281/500 calls=12 completion_tokens=7342
+Starting 301/500 uid=test/algebra/1842.json
+Finished 244/500 calls=12 completion_tokens=20728
+Starting 302/500 uid=test/algebra/892.json
+Finished 255/500 calls=12 completion_tokens=17032
+Starting 303/500 uid=test/prealgebra/1865.json
+Finished 243/500 calls=12 completion_tokens=21602
+Starting 304/500 uid=test/algebra/1425.json
+Finished 273/500 calls=12 completion_tokens=12356
+Starting 305/500 uid=test/precalculus/920.json
+Finished 221/500 calls=12 completion_tokens=30628
+Starting 306/500 uid=test/counting_and_probability/765.json
+Finished 270/500 calls=12 completion_tokens=14721
+Starting 307/500 uid=test/geometry/967.json
+Finished 278/500 calls=12 completion_tokens=11205
+Starting 308/500 uid=test/precalculus/902.json
+Finished 279/500 calls=12 completion_tokens=12371
+Starting 309/500 uid=test/algebra/2551.json
+Finished 286/500 calls=12 completion_tokens=8941
+Starting 310/500 uid=test/intermediate_algebra/1111.json
+Finished 195/500 calls=12 completion_tokens=51568
+Starting 311/500 uid=test/algebra/1282.json
+Finished 297/500 calls=12 completion_tokens=6459
+Starting 312/500 uid=test/algebra/1255.json
+Finished 210/500 calls=12 completion_tokens=34862
+Starting 313/500 uid=test/prealgebra/1436.json
+Finished 224/500 calls=12 completion_tokens=33812
+Starting 314/500 uid=test/counting_and_probability/389.json
+Finished 267/500 calls=12 completion_tokens=18764
+Starting 315/500 uid=test/algebra/509.json
+Finished 292/500 calls=12 completion_tokens=10246
+Starting 316/500 uid=test/algebra/686.json
+Finished 300/500 calls=12 completion_tokens=6179
+Starting 317/500 uid=test/algebra/2058.json
+Finished 253/500 calls=12 completion_tokens=25333
+Starting 318/500 uid=test/geometry/434.json
+Finished 229/500 calls=12 completion_tokens=34820
+Starting 319/500 uid=test/counting_and_probability/230.json
+Finished 296/500 calls=12 completion_tokens=9427
+Starting 320/500 uid=test/intermediate_algebra/1197.json
+Finished 295/500 calls=12 completion_tokens=9963
+Starting 321/500 uid=test/precalculus/1202.json
+Finished 262/500 calls=12 completion_tokens=22910
+Starting 322/500 uid=test/precalculus/263.json
+Finished 218/500 calls=12 completion_tokens=37331
+Starting 323/500 uid=test/number_theory/483.json
+Finished 304/500 calls=12 completion_tokens=6480
+Starting 324/500 uid=test/number_theory/72.json
+Finished 277/500 calls=12 completion_tokens=18718
+Starting 325/500 uid=test/algebra/2046.json
+Finished 252/500 calls=12 completion_tokens=28022
+Starting 326/500 uid=test/prealgebra/1139.json
+Finished 233/500 calls=12 completion_tokens=37094
+Starting 327/500 uid=test/geometry/817.json
+Finished 294/500 calls=12 completion_tokens=13065
+Starting 328/500 uid=test/prealgebra/1247.json
+Finished 289/500 calls=12 completion_tokens=14750
+Starting 329/500 uid=test/number_theory/1002.json
+Finished 212/500 calls=12 completion_tokens=40605
+Starting 330/500 uid=test/intermediate_algebra/1014.json
+Finished 312/500 calls=12 completion_tokens=4283
+Starting 331/500 uid=test/algebra/1349.json
+Finished 299/500 calls=12 completion_tokens=10481
+Starting 332/500 uid=test/prealgebra/1646.json
+Finished 283/500 calls=12 completion_tokens=16832
+Starting 333/500 uid=test/algebra/1265.json
+Finished 284/500 calls=12 completion_tokens=16027
+Starting 334/500 uid=test/counting_and_probability/870.json
+Finished 307/500 calls=12 completion_tokens=7633
+Starting 335/500 uid=test/algebra/873.json
+Finished 314/500 calls=12 completion_tokens=4619
+Starting 336/500 uid=test/algebra/2176.json
+Finished 298/500 calls=12 completion_tokens=11745
+Starting 337/500 uid=test/counting_and_probability/894.json
+Finished 309/500 calls=12 completion_tokens=6848
+Starting 338/500 uid=test/precalculus/96.json
+Finished 269/500 calls=12 completion_tokens=25322
+Starting 339/500 uid=test/counting_and_probability/134.json
+Finished 271/500 calls=12 completion_tokens=25373
+Starting 340/500 uid=test/counting_and_probability/803.json
+Finished 288/500 calls=12 completion_tokens=19145
+Starting 341/500 uid=test/algebra/661.json
+Finished 293/500 calls=12 completion_tokens=18024
+Starting 342/500 uid=test/prealgebra/505.json
+Finished 206/500 calls=12 completion_tokens=49498
+Starting 343/500 uid=test/precalculus/819.json
+Finished 265/500 calls=12 completion_tokens=28583
+Starting 344/500 uid=test/number_theory/753.json
+Finished 301/500 calls=12 completion_tokens=15560
+Starting 345/500 uid=test/algebra/1035.json
+Finished 247/500 calls=12 completion_tokens=36539
+Starting 346/500 uid=test/geometry/711.json
+Finished 266/500 calls=12 completion_tokens=30175
+Starting 347/500 uid=test/number_theory/911.json
+Finished 235/500 calls=12 completion_tokens=43133
+Starting 348/500 uid=test/prealgebra/951.json
+Finished 325/500 calls=12 completion_tokens=7414
+Starting 349/500 uid=test/precalculus/681.json
+Finished 333/500 calls=12 completion_tokens=6757
+Starting 350/500 uid=test/prealgebra/1238.json
+Finished 311/500 calls=12 completion_tokens=14922
+Starting 351/500 uid=test/precalculus/779.json
+Finished 343/500 calls=12 completion_tokens=4996
+Starting 352/500 uid=test/prealgebra/2037.json
+Finished 328/500 calls=12 completion_tokens=10667
+Starting 353/500 uid=test/number_theory/234.json
+Finished 268/500 calls=12 completion_tokens=35885
+Starting 354/500 uid=test/intermediate_algebra/515.json
+Finished 342/500 calls=12 completion_tokens=6047
+Starting 355/500 uid=test/geometry/843.json
+Finished 335/500 calls=12 completion_tokens=9834
+Starting 356/500 uid=test/precalculus/356.json
+Finished 313/500 calls=12 completion_tokens=16350
+Starting 357/500 uid=test/intermediate_algebra/607.json
+Finished 317/500 calls=12 completion_tokens=15300
+Starting 358/500 uid=test/algebra/864.json
+Finished 324/500 calls=12 completion_tokens=13288
+Starting 359/500 uid=test/intermediate_algebra/199.json
+Finished 345/500 calls=12 completion_tokens=7293
+Starting 360/500 uid=test/prealgebra/1742.json
+Finished 315/500 calls=12 completion_tokens=17918
+Starting 361/500 uid=test/algebra/1547.json
+Finished 319/500 calls=12 completion_tokens=16815
+Starting 362/500 uid=test/intermediate_algebra/158.json
+Finished 348/500 calls=12 completion_tokens=7226
+Starting 363/500 uid=test/algebra/251.json
+Finished 331/500 calls=12 completion_tokens=14752
+Starting 364/500 uid=test/number_theory/45.json
+Finished 340/500 calls=12 completion_tokens=12183
+Starting 365/500 uid=test/prealgebra/2066.json
+Finished 350/500 calls=12 completion_tokens=6873
+Starting 366/500 uid=test/algebra/733.json
+Finished 323/500 calls=12 completion_tokens=18753
+Starting 367/500 uid=test/geometry/248.json
+Finished 358/500 calls=12 completion_tokens=4305
+Starting 368/500 uid=test/geometry/702.json
+Finished 352/500 calls=12 completion_tokens=5689
+Starting 369/500 uid=test/intermediate_algebra/1992.json
+Finished 354/500 calls=12 completion_tokens=5387
+Starting 370/500 uid=test/intermediate_algebra/1791.json
+Finished 285/500 calls=12 completion_tokens=35095
+Starting 371/500 uid=test/prealgebra/1961.json
+Finished 355/500 calls=12 completion_tokens=7419
+Starting 372/500 uid=test/prealgebra/1622.json
+Finished 337/500 calls=12 completion_tokens=17816
+Starting 373/500 uid=test/geometry/353.json
+Finished 344/500 calls=12 completion_tokens=14451
+Starting 374/500 uid=test/number_theory/928.json
+Finished 280/500 calls=12 completion_tokens=41011
+Starting 375/500 uid=test/algebra/1343.json
+Finished 363/500 calls=12 completion_tokens=5382
+Starting 376/500 uid=test/intermediate_algebra/1806.json
+Finished 303/500 calls=12 completion_tokens=31489
+Starting 377/500 uid=test/intermediate_algebra/190.json
+Finished 291/500 calls=12 completion_tokens=37339
+Starting 378/500 uid=test/number_theory/691.json
+Finished 290/500 calls=12 completion_tokens=38055
+Starting 379/500 uid=test/intermediate_algebra/1407.json
+Finished 341/500 calls=12 completion_tokens=18810
+Starting 380/500 uid=test/intermediate_algebra/47.json
+Finished 356/500 calls=12 completion_tokens=10608
+Starting 381/500 uid=test/number_theory/679.json
+Finished 360/500 calls=12 completion_tokens=8827
+Starting 382/500 uid=test/number_theory/427.json
+Finished 361/500 calls=12 completion_tokens=8817
+Starting 383/500 uid=test/intermediate_algebra/1467.json
+Finished 316/500 calls=12 completion_tokens=27449
+Starting 384/500 uid=test/intermediate_algebra/1898.json
+Finished 275/500 calls=12 completion_tokens=45595
+Starting 385/500 uid=test/algebra/297.json
+Finished 306/500 calls=12 completion_tokens=33076
+Starting 386/500 uid=test/intermediate_algebra/1566.json
+Finished 338/500 calls=12 completion_tokens=22700
+Starting 387/500 uid=test/geometry/283.json
+Finished 351/500 calls=12 completion_tokens=14948
+Starting 388/500 uid=test/prealgebra/1044.json
+Finished 372/500 calls=12 completion_tokens=5295
+Starting 389/500 uid=test/intermediate_algebra/558.json
+Finished 287/500 calls=12 completion_tokens=42997
+Starting 390/500 uid=test/prealgebra/1761.json
+Finished 305/500 calls=12 completion_tokens=36347
+Starting 391/500 uid=test/prealgebra/1907.json
+Finished 353/500 calls=12 completion_tokens=17445
+Starting 392/500 uid=test/geometry/686.json
+Finished 373/500 calls=12 completion_tokens=7964
+Starting 393/500 uid=test/intermediate_algebra/2015.json
+Finished 375/500 calls=12 completion_tokens=7172
+Starting 394/500 uid=test/precalculus/541.json
+Finished 367/500 calls=12 completion_tokens=11585
+Starting 395/500 uid=test/algebra/567.json
+Finished 365/500 calls=12 completion_tokens=13989
+Starting 396/500 uid=test/number_theory/89.json
+Finished 364/500 calls=12 completion_tokens=14433
+Starting 397/500 uid=test/counting_and_probability/159.json
+Finished 310/500 calls=12 completion_tokens=38173
+Starting 398/500 uid=test/counting_and_probability/23957.json
+Finished 330/500 calls=12 completion_tokens=31938
+Starting 399/500 uid=test/prealgebra/1973.json
+Finished 302/500 calls=12 completion_tokens=34505
+Starting 400/500 uid=test/precalculus/398.json
+Finished 371/500 calls=12 completion_tokens=11781
+Starting 401/500 uid=test/prealgebra/1834.json
+Finished 378/500 calls=12 completion_tokens=9872
+Starting 402/500 uid=test/counting_and_probability/238.json
+Finished 321/500 calls=12 completion_tokens=36519
+Starting 403/500 uid=test/intermediate_algebra/1102.json
+Finished 336/500 calls=12 completion_tokens=32104
+Starting 404/500 uid=test/algebra/2199.json
+Finished 391/500 calls=12 completion_tokens=4860
+Starting 405/500 uid=test/prealgebra/1747.json
+Finished 308/500 calls=12 completion_tokens=35059
+Starting 406/500 uid=test/intermediate_algebra/752.json
+Finished 329/500 calls=12 completion_tokens=35932
+Starting 407/500 uid=test/precalculus/1300.json
+Finished 347/500 calls=12 completion_tokens=29084
+Starting 408/500 uid=test/number_theory/516.json
+Finished 334/500 calls=12 completion_tokens=35124
+Starting 409/500 uid=test/geometry/561.json
+Finished 349/500 calls=12 completion_tokens=21086
+Starting 410/500 uid=test/intermediate_algebra/207.json
+Finished 390/500 calls=12 completion_tokens=8128
+Starting 411/500 uid=test/intermediate_algebra/2146.json
+Finished 326/500 calls=12 completion_tokens=37810
+Starting 412/500 uid=test/algebra/2232.json
+Finished 327/500 calls=12 completion_tokens=37394
+Starting 413/500 uid=test/geometry/65.json
+Finished 399/500 calls=12 completion_tokens=4296
+Starting 414/500 uid=test/precalculus/190.json
+Finished 401/500 calls=12 completion_tokens=4631
+Starting 415/500 uid=test/number_theory/1090.json
+Finished 320/500 calls=12 completion_tokens=42493
+Starting 416/500 uid=test/algebra/2251.json
+Finished 394/500 calls=12 completion_tokens=8584
+Starting 417/500 uid=test/precalculus/24313.json
+Finished 384/500 calls=12 completion_tokens=14495
+Starting 418/500 uid=test/geometry/846.json
+Finished 398/500 calls=12 completion_tokens=6791
+Starting 419/500 uid=test/number_theory/1032.json
+Finished 405/500 calls=12 completion_tokens=3900
+Starting 420/500 uid=test/algebra/2157.json
+Finished 374/500 calls=12 completion_tokens=18308
+Starting 421/500 uid=test/prealgebra/2019.json
+Finished 339/500 calls=12 completion_tokens=37388
+Starting 422/500 uid=test/intermediate_algebra/1410.json
+Finished 332/500 calls=12 completion_tokens=40445
+Starting 423/500 uid=test/intermediate_algebra/279.json
+Finished 395/500 calls=12 completion_tokens=8836
+Starting 424/500 uid=test/number_theory/183.json
+Finished 382/500 calls=12 completion_tokens=17054
+Starting 425/500 uid=test/intermediate_algebra/1994.json
+Finished 366/500 calls=12 completion_tokens=24541
+Starting 426/500 uid=test/algebra/2214.json
+Finished 369/500 calls=12 completion_tokens=24708
+Starting 427/500 uid=test/algebra/1332.json
+Finished 404/500 calls=12 completion_tokens=7015
+Starting 428/500 uid=test/precalculus/1199.json
+Finished 318/500 calls=12 completion_tokens=39517
+Starting 429/500 uid=test/algebra/478.json
+Finished 412/500 calls=12 completion_tokens=6924
+Starting 430/500 uid=test/number_theory/1172.json
+Finished 359/500 calls=12 completion_tokens=32347
+Starting 431/500 uid=test/number_theory/203.json
+Finished 416/500 calls=12 completion_tokens=6370
+Starting 432/500 uid=test/intermediate_algebra/623.json
+Finished 421/500 calls=12 completion_tokens=5559
+Starting 433/500 uid=test/prealgebra/1423.json
+Finished 346/500 calls=12 completion_tokens=42348
+Starting 434/500 uid=test/intermediate_algebra/754.json
+Finished 402/500 calls=12 completion_tokens=14832
+Starting 435/500 uid=test/number_theory/1201.json
+Finished 420/500 calls=12 completion_tokens=7959
+Starting 436/500 uid=test/geometry/73.json
+Finished 417/500 calls=12 completion_tokens=8933
+Starting 437/500 uid=test/prealgebra/1302.json
+Finished 387/500 calls=12 completion_tokens=23394
+Starting 438/500 uid=test/geometry/1140.json
+Finished 403/500 calls=12 completion_tokens=15811
+Starting 439/500 uid=test/algebra/2080.json
+Finished 357/500 calls=12 completion_tokens=38443
+Starting 440/500 uid=test/prealgebra/1804.json
+Finished 370/500 calls=12 completion_tokens=31373
+Starting 441/500 uid=test/algebra/634.json
+Finished 426/500 calls=12 completion_tokens=6854
+Starting 442/500 uid=test/geometry/226.json
+Finished 388/500 calls=12 completion_tokens=24230
+Starting 443/500 uid=test/prealgebra/1991.json
+Finished 429/500 calls=12 completion_tokens=4991
+Starting 444/500 uid=test/algebra/2102.json
+Finished 396/500 calls=12 completion_tokens=19588
+Starting 445/500 uid=test/intermediate_algebra/1454.json
+Finished 422/500 calls=12 completion_tokens=9931
+Starting 446/500 uid=test/prealgebra/1114.json
+Finished 381/500 calls=12 completion_tokens=28690
+Starting 447/500 uid=test/number_theory/521.json
+Finished 397/500 calls=12 completion_tokens=20708
+Starting 448/500 uid=test/intermediate_algebra/2152.json
+Finished 379/500 calls=12 completion_tokens=31744
+Starting 449/500 uid=test/intermediate_algebra/1168.json
+Finished 437/500 calls=12 completion_tokens=4088
+Starting 450/500 uid=test/prealgebra/1512.json
+Finished 427/500 calls=12 completion_tokens=12266
+Starting 451/500 uid=test/algebra/2193.json
+Finished 322/500 calls=12 completion_tokens=59856
+Starting 452/500 uid=test/precalculus/625.json
+Finished 362/500 calls=12 completion_tokens=42795
+Starting 453/500 uid=test/number_theory/533.json
+Finished 439/500 calls=12 completion_tokens=6127
+Starting 454/500 uid=test/precalculus/990.json
+Finished 392/500 calls=12 completion_tokens=28514
+Starting 455/500 uid=test/intermediate_algebra/1462.json
+Finished 436/500 calls=12 completion_tokens=7864
+Starting 456/500 uid=test/algebra/276.json
+Finished 435/500 calls=12 completion_tokens=8024
+Starting 457/500 uid=test/precalculus/44.json
+Finished 386/500 calls=12 completion_tokens=33471
+Starting 458/500 uid=test/number_theory/1257.json
+Finished 368/500 calls=12 completion_tokens=41873
+Starting 459/500 uid=test/counting_and_probability/51.json
+Finished 425/500 calls=12 completion_tokens=16794
+Starting 460/500 uid=test/number_theory/631.json
+Finished 406/500 calls=12 completion_tokens=25479
+Starting 461/500 uid=test/number_theory/459.json
+Finished 444/500 calls=12 completion_tokens=8131
+Starting 462/500 uid=test/intermediate_algebra/134.json
+Finished 440/500 calls=12 completion_tokens=10726
+Starting 463/500 uid=test/counting_and_probability/339.json
+Finished 430/500 calls=12 completion_tokens=16213
+Starting 464/500 uid=test/prealgebra/874.json
+Finished 385/500 calls=12 completion_tokens=38133
+Starting 465/500 uid=test/intermediate_algebra/345.json
+Finished 447/500 calls=12 completion_tokens=8483
+Starting 466/500 uid=test/precalculus/499.json
+Finished 449/500 calls=12 completion_tokens=6469
+Starting 467/500 uid=test/intermediate_algebra/591.json
+Finished 380/500 calls=12 completion_tokens=40025
+Starting 468/500 uid=test/counting_and_probability/119.json
+Finished 441/500 calls=12 completion_tokens=11447
+Starting 469/500 uid=test/intermediate_algebra/960.json
+Finished 376/500 calls=12 completion_tokens=42459
+Starting 470/500 uid=test/geometry/1108.json
+Finished 446/500 calls=12 completion_tokens=9809
+Starting 471/500 uid=test/prealgebra/805.json
+Finished 423/500 calls=12 completion_tokens=22263
+Starting 472/500 uid=test/number_theory/627.json
+Finished 377/500 calls=12 completion_tokens=42122
+Starting 473/500 uid=test/intermediate_algebra/776.json
+Finished 408/500 calls=12 completion_tokens=28696
+Starting 474/500 uid=test/prealgebra/1922.json
+Finished 415/500 calls=12 completion_tokens=26555
+Starting 475/500 uid=test/prealgebra/1388.json
+Finished 407/500 calls=12 completion_tokens=30559
+Starting 476/500 uid=test/number_theory/515.json
+Finished 432/500 calls=12 completion_tokens=19224
+Starting 477/500 uid=test/intermediate_algebra/431.json
+Finished 419/500 calls=12 completion_tokens=27210
+Starting 478/500 uid=test/intermediate_algebra/991.json
+Finished 452/500 calls=12 completion_tokens=10527
+Starting 479/500 uid=test/intermediate_algebra/1151.json
+Finished 393/500 calls=12 completion_tokens=34561
+Starting 480/500 uid=test/precalculus/1252.json
+Finished 451/500 calls=12 completion_tokens=11536
+Starting 481/500 uid=test/geometry/627.json
+Finished 389/500 calls=12 completion_tokens=42980
+Starting 482/500 uid=test/number_theory/109.json
+Finished 470/500 calls=12 completion_tokens=5482
+Starting 483/500 uid=test/algebra/1837.json
+Finished 456/500 calls=12 completion_tokens=10878
+Starting 484/500 uid=test/algebra/346.json
+Finished 463/500 calls=12 completion_tokens=7376
+Starting 485/500 uid=test/algebra/2517.json
+Finished 433/500 calls=12 completion_tokens=22775
+Starting 486/500 uid=test/geometry/947.json
+Finished 474/500 calls=12 completion_tokens=4537
+Starting 487/500 uid=test/geometry/965.json
+Finished 413/500 calls=12 completion_tokens=28173
+Starting 488/500 uid=test/algebra/2593.json
+Finished 459/500 calls=12 completion_tokens=11881
+Starting 489/500 uid=test/intermediate_algebra/337.json
+Finished 477/500 calls=12 completion_tokens=4265
+Starting 490/500 uid=test/prealgebra/631.json
+Finished 468/500 calls=12 completion_tokens=9550
+Starting 491/500 uid=test/algebra/1553.json
+Finished 410/500 calls=12 completion_tokens=37758
+Starting 492/500 uid=test/prealgebra/1128.json
+Finished 475/500 calls=12 completion_tokens=6990
+Starting 493/500 uid=test/precalculus/1303.json
+Finished 453/500 calls=12 completion_tokens=16497
+Starting 494/500 uid=test/number_theory/612.json
+Finished 383/500 calls=12 completion_tokens=44484
+Starting 495/500 uid=test/intermediate_algebra/2196.json
+Finished 472/500 calls=12 completion_tokens=11109
+Starting 496/500 uid=test/intermediate_algebra/428.json
+Finished 462/500 calls=12 completion_tokens=13805
+Starting 497/500 uid=test/prealgebra/105.json
+Finished 484/500 calls=12 completion_tokens=4310
+Starting 498/500 uid=test/algebra/2789.json
+Finished 443/500 calls=12 completion_tokens=26071
+Starting 499/500 uid=test/algebra/824.json
+Finished 424/500 calls=12 completion_tokens=36656
+Starting 500/500 uid=test/intermediate_algebra/2022.json
+Finished 414/500 calls=12 completion_tokens=40679
+Finished 409/500 calls=12 completion_tokens=43897
+Finished 461/500 calls=12 completion_tokens=17208
+Finished 418/500 calls=12 completion_tokens=40831
+Finished 434/500 calls=12 completion_tokens=29690
+Finished 476/500 calls=12 completion_tokens=11665
+Finished 431/500 calls=12 completion_tokens=34119
+Finished 450/500 calls=12 completion_tokens=24683
+Finished 454/500 calls=12 completion_tokens=24399
+Finished 467/500 calls=12 completion_tokens=19488
+Finished 488/500 calls=12 completion_tokens=9282
+Finished 438/500 calls=12 completion_tokens=33778
+Finished 400/500 calls=12 completion_tokens=52393
+Finished 498/500 calls=12 completion_tokens=5249
+Finished 478/500 calls=12 completion_tokens=14572
+Finished 497/500 calls=12 completion_tokens=6924
+Finished 480/500 calls=12 completion_tokens=15426
+Finished 428/500 calls=12 completion_tokens=43197
+Finished 411/500 calls=12 completion_tokens=51174
+Finished 499/500 calls=12 completion_tokens=8875
+Finished 466/500 calls=12 completion_tokens=26274
+Finished 442/500 calls=12 completion_tokens=39527
+Finished 457/500 calls=12 completion_tokens=32002
+Finished 458/500 calls=12 completion_tokens=32429
+Finished 448/500 calls=12 completion_tokens=37054
+Finished 483/500 calls=12 completion_tokens=21351
+Finished 493/500 calls=12 completion_tokens=17164
+Finished 482/500 calls=12 completion_tokens=22089
+Finished 445/500 calls=12 completion_tokens=44323
+Finished 460/500 calls=12 completion_tokens=36052
+Finished 479/500 calls=12 completion_tokens=26641
+Finished 489/500 calls=12 completion_tokens=21964
+Finished 491/500 calls=12 completion_tokens=25393
+Finished 455/500 calls=12 completion_tokens=41522
+Finished 496/500 calls=12 completion_tokens=24603
+Finished 494/500 calls=12 completion_tokens=26715
+Finished 485/500 calls=12 completion_tokens=30941
+Finished 464/500 calls=12 completion_tokens=39990
+Finished 469/500 calls=12 completion_tokens=42634
+Finished 492/500 calls=12 completion_tokens=30081
+Finished 481/500 calls=12 completion_tokens=39215
+Finished 486/500 calls=12 completion_tokens=35360
+Finished 465/500 calls=12 completion_tokens=43850
+Finished 495/500 calls=12 completion_tokens=33231
+Finished 473/500 calls=12 completion_tokens=43667
+Finished 487/500 calls=12 completion_tokens=43264
+Finished 490/500 calls=12 completion_tokens=38548
+Finished 471/500 calls=12 completion_tokens=51530
+Finished 500/500 calls=12 completion_tokens=45468

@@ -1,0 +1,2 @@
+questions,final_correct,final_accuracy,initial_correct,accepts,revision_calls,mean_calls,mean_completed_calls,mean_tokens,mean_seconds,errors
+10,7,0.7,6,6,4,2.4,2.4,3220.7,43.08780336140044,2
