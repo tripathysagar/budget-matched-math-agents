@@ -3,6 +3,8 @@
 Experiments with Qwen3-0.6B on MATH-500 compare a baseline, five-sample
 voting, self-critique, actor-critique and independent agreement.
 
+See the [project and file guide](PROJECT_GUIDE.md) for a breakdown of every experiment and published file.
+
 ## Results
 
 The final 500-question run scored 339/500 for the baseline and 342/500
